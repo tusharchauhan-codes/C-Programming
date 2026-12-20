@@ -1,0 +1,3 @@
+// WAP IN C TO FIND HCF  USING LOOP
+
+
